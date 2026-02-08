@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tacos Municipales - Tacos auténticos con un estilo único. Visítanos en Metrocentro, Zona Rosa y Las Piletas.">
+    <title>Tacos Municipales | Sabor Auténtico</title>
+    
+    <!-- === FONTS & STYLES === -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- === HEADER === -->
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">
+                TACOS<br>MUNICIPALES
+            </a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#hero">Inicio</a></li>
+                    <li><a href="#locations">Ubicaciones</a></li>
+                    <li><a href="#menu">Menú</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="https://wa.me/50312345678" target="_blank" class="btn btn-white">Pedir Ahora</a>
+                <button class="mobile-menu-btn" aria-label="Abrir menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- === HERO SECTION === -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="bounce-in">¡ESTAMOS<br>LISTOS!</h1>
+            <p>El verdadero sabor mexicano en El Salvador.</p>
+            <div class="hero-buttons">
+               <a href="#locations" class="btn btn-white">Ver Sucursales</a>
+                <button onclick="openMenuModal('general')" class="btn btn-outline">Ver Menú Principal</button>
+            </div>
+        </div>
+        
+        </div>
+
+
+    </section>
+
+    <!-- === LOCATIONS SECTION === -->
+    <section id="locations" class="section red-bg">
+        <div class="container">
+            <h2 class="section-title white-text">Nuestras Sucursales</h2>
+            <div class="locations-grid">
+                
+                <!-- Location 1: Metrocentro -->
+                <div class="location-card" onclick="openLocationModal('metrocentro')">
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-building"></i></div>
+                        <h3>Metrocentro</h3>
+                        <p>Click para ver horario, ubicación y menú.</p>
+                        <button class="btn btn-small">Ver Detalles</button>
+                    </div>
+                </div>
+
+                <!-- Location 2: Zona Rosa -->
+                <div class="location-card" onclick="openLocationModal('zonarosa')">
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-martini-glass-citrus"></i></div>
+                        <h3>Zona Rosa</h3>
+                        <p>Click para ver horario, ubicación y menú.</p>
+                        <button class="btn btn-small">Ver Detalles</button>
+                    </div>
+                </div>
+
+                <!-- Location 3: Las Piletas -->
+                <div class="location-card" onclick="openLocationModal('piletas')">
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-water"></i></div>
+                        <h3>Las Piletas</h3>
+                        <p>Click para ver horario, ubicación y menú.</p>
+                        <button class="btn btn-small">Ver Detalles</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- === MENU PREVIEW === -->
+    <section id="menu" class="section white-bg">
+        <div class="container">
+            <h2 class="section-title red-text">Nuestro Menú</h2>
+            <p class="section-subtitle">Selecciona una sucursal arriba para ver su menú.</p>
+            <div class="menu-placeholders">
+                <div class="menu-item">
+                    <img src="imagenes/tacos.jpeg" alt="Tacos">
+                    <span class="menu-label">TACOS</span>
+                </div>
+                <div class="menu-item">
+                    <img src="imagenes/torta.jpeg" alt="Tortas">
+                    <span class="menu-label">TORTAS</span>
+                </div>
+                <div class="menu-item">
+                    <img src="imagenes/bebida.jpeg" alt="Bebidas">
+                    <span class="menu-label">BEBIDAS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- === GALLERY SECTION === -->
+    <section id="gallery" class="section red-bg">
+        <div class="container">
+            <h2 class="section-title white-text">Galería de Sabor</h2>
+            <div class="gallery-grid">
+                <!-- Gallery Item 1 (Large) -->
+                <div class="gallery-item item-large">
+                    <img src="galeria-sabor/Screenshot_20260113_115148_edit_2839289650888311.jpg" alt="Plato Especial" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-camera"></i>
+                        <span>¡Delicioso!</span>
+                    </div>
+                </div>
+                <!-- Gallery Item 2 -->
+                <div class="gallery-item">
+                     <img src="galeria-sabor/Screenshot_20260113_151203_edit_2839187044777613 (copia).jpg" alt="Tacos Variados" loading="lazy">
+                </div>
+                <!-- Gallery Item 3 -->
+                <div class="gallery-item">
+                     <img src="galeria-sabor/Screenshot_20260113_151211_edit_2839174691603150 (copia).jpg" alt="Ambiente" loading="lazy">
+                </div>
+                <!-- Gallery Item 4 -->
+                 <div class="gallery-item">
+                     <img src="galeria-sabor/Screenshot_20260113_151233_edit_2839158425079457.jpg" alt="Salsas y Acompañamientos" loading="lazy">
+                </div>
+                <!-- Gallery Item 5 -->
+                 <div class="gallery-item">
+                     <img src="galeria-sabor/Screenshot_20260113_151247_edit_2839130013479379.jpg" alt="Bebidas Refrescantes" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- === SERVICES === -->
+    <section id="services" class="section red-bg pattern-bg">
+        <div class="container">
+            <div class="services-wrapper">
+                
+                <!-- Delivery Box -->
+                <div class="service-box red-schema">
+                    <i class="fa-solid fa-motorcycle"></i>
+                    <h3>Delivery</h3>
+                    <p>¡Llevamos el sabor hasta tu casa! Pide por WhatsApp.</p>
+                    <a href="https://wa.me/50312345678?text=Hola,%20quiero%20hacer%20un%20pedido%20a%20domicilio" target="_blank" class="btn btn-red">Pedir Delivery</a>
+                </div>
+
+                <!-- Reservations Box -->
+                <div class="service-box red-schema">
+                    <i class="fa-regular fa-calendar-check"></i>
+                    <h3>Reservaciones</h3>
+                    <p>Asegura tu mesa para cumpleaños y eventos.</p>
+                    <button onclick="openReservationModal()" class="btn btn-red">Reservar Mesa</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- === FOOTER === -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h4>Tacos Municipales</h4>
+                    <p>Sabor que une.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 Tacos Municipales. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- === MODALS === -->
+
+    <!-- Location Details Modal -->
+    <div id="locationModal" class="modal">
+        <div class="modal-content location-modal-content">
+            <span class="close-btn" onclick="closeModal('locationModal')">&times;</span>
+            <div class="modal-header">
+                <h2 id="locTitle">Sucursal</h2>
+            </div>
+            <div class="modal-body">
+                <div class="info-section">
+                    <h4><i class="fa-regular fa-clock"></i> Horarios</h4>
+                    <p id="locHours">--</p>
+                </div>
+                <div class="info-section">
+                    <h4><i class="fa-solid fa-location-dot"></i> Ubicación</h4>
+                    <p id="locAddress">--</p>
+                    <div id="locMap" class="map-container">
+                        <!-- Iframe injected by JS -->
+                    </div>
+                </div>
+                <div class="action-section">
+                    <button id="btnLocMenu" class="btn btn-red">Ver Menú PDF</button>
+                    <a id="btnLocDelivery" href="#" target="_blank" class="btn btn-outline-dark">Pedir Aquí</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PDF Menu Modal -->
+    <div id="menuModal" class="modal">
+        <div class="modal-content menu-modal-content">
+            <span class="close-btn" onclick="closeModal('menuModal')">&times;</span>
+            <h2 id="menuTitle">Menú</h2>
+            <div class="pdf-container">
+                <iframe id="menuFrame" src="" width="100%" height="500px" title="Visor de Menú"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Reservation Modal -->
+    <div id="reservationModal" class="modal">
+        <div class="modal-content reservation-modal-content">
+            <span class="close-btn" onclick="closeModal('reservationModal')">&times;</span>
+            <h2>Reservar Mesa</h2>
+            <form id="reservationForm" onsubmit="submitReservation(event)">
+                <div class="form-group">
+                    <label for="resName">Nombre</label>
+                    <input type="text" id="resName" required placeholder="Tu nombre">
+                </div>
+                <div class="form-group">
+                    <label for="resLocation">Sucursal</label>
+                    <select id="resLocation">
+                        <option value="Metrocentro">Metrocentro</option>
+                        <option value="Zona Rosa">Zona Rosa</option>
+                        <option value="Las Piletas">Las Piletas</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="resPeople">Personas</label>
+                    <input type="number" id="resPeople" min="1" value="2" required>
+                </div>
+                <div class="form-group">
+                    <label for="resDate">Fecha y Hora</label>
+                    <input type="datetime-local" id="resDate" required>
+                </div>
+                <button type="submit" class="btn btn-red full-width">Confirmar Reserva</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
